@@ -1,2 +1,2 @@
-# jumia_assignment1
-Excel based Jumia Assignment
+# Excel_assignment1
+Excel based Assignment
